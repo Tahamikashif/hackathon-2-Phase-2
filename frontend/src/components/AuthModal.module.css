@@ -1,0 +1,147 @@
+.modal-overlay {
+  @apply fixed inset-0 z-50 overflow-y-auto;
+}
+
+.modal-container {
+  @apply flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0;
+}
+
+.modal-backdrop {
+  @apply fixed inset-0 transition-opacity;
+}
+
+.modal-content {
+  @apply inline-block align-bottom bg-white rounded-2xl text-left overflow-hidden shadow-xl transform transition-all sm:my-8 sm:align-middle sm:max-w-lg sm:w-full;
+}
+
+.modal-body {
+  @apply p-6;
+}
+
+.close-button {
+  @apply text-gray-400 hover:text-gray-500 focus:outline-none;
+}
+
+.auth-header {
+  @apply text-center mb-6;
+}
+
+.auth-icon-container {
+  @apply mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 shadow-lg mb-3;
+}
+
+.auth-title {
+  @apply text-2xl font-bold text-gray-900;
+}
+
+.auth-subtitle {
+  @apply mt-2 text-sm text-gray-600;
+}
+
+.form-group {
+  @apply space-y-4;
+}
+
+.form-row {
+  @apply grid grid-cols-2 gap-4;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-gray-700 mb-1;
+}
+
+.input-wrapper {
+  @apply relative;
+}
+
+.input-field {
+  @apply block w-full pl-10 pr-3 py-2.5 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-300;
+}
+
+.input-icon {
+  @apply absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none;
+}
+
+.input-icon-svg {
+  @apply h-5 w-5 text-gray-400;
+}
+
+.password-toggle-button {
+  @apply absolute inset-y-0 right-0 pr-3 flex items-center;
+}
+
+.password-toggle-icon {
+  @apply h-5 w-5 text-gray-400 hover:text-gray-600;
+}
+
+.remember-forgot-row {
+  @apply flex items-center justify-between;
+}
+
+.checkbox-wrapper {
+  @apply flex items-center;
+}
+
+.checkbox {
+  @apply h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded;
+}
+
+.checkbox-label {
+  @apply ml-2 block text-sm text-gray-700;
+}
+
+.forgot-link {
+  @apply font-medium text-indigo-600 hover:text-indigo-500;
+}
+
+.submit-button {
+  @apply w-full flex justify-center py-2.5 px-4 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-300;
+}
+
+.submit-button-loading {
+  @apply bg-indigo-400 cursor-not-allowed;
+}
+
+.submit-button-active {
+  @apply bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700;
+}
+
+.divider-container {
+  @apply mt-6;
+}
+
+.divider-relative {
+  @apply relative;
+}
+
+.divider-line {
+  @apply absolute inset-0 flex items-center;
+}
+
+.divider-border {
+  @apply w-full border-t border-gray-300;
+}
+
+.divider-text {
+  @apply relative flex justify-center text-sm;
+}
+
+.divider-text-span {
+  @apply px-2 bg-white text-gray-500;
+}
+
+.social-buttons-grid {
+  @apply mt-4 grid grid-cols-3 gap-3;
+}
+
+.social-button {
+  @apply w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-lg shadow-sm bg-white text-sm font-medium text-gray-700 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-300;
+}
+
+.toggle-mode {
+  @apply mt-6 text-center text-sm text-gray-600;
+}
+
+.toggle-link {
+  @apply font-medium text-indigo-600 hover:text-indigo-500;
+}
